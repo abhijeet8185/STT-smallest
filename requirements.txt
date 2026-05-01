@@ -1,0 +1,9 @@
+requests
+google-generativeai
+python-dotenv
+demucs
+torch
+torchaudio
+torchcodec
+slack_sdk
+soundfile

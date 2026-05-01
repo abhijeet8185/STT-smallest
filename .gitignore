@@ -1,0 +1,31 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# OS/editor noise
+.DS_Store
+
+# Runtime/transcription artifacts
+.smallest_done.txt
+.smallest_claimed/
+outputs_smallest/
+
+# Temp files
+tmp.txt
+*.log
